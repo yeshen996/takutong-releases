@@ -1,0 +1,24 @@
+{
+  "payload_b64": "eyJhcHBfaWQiOiJ0YWt1dG9uZyIsInJldmlzaW9uIjo4LCJpc3N1ZWRfYXQiOiIyMDI2LTEyLTI3VDE0OjAwOjM2LjI4MDExNjArMDA6MDAiLCJsYXRlc3RfdmVyc2lvbiI6IjEuMC4wIiwiZm9yY2VfdXBkYXRlIjpmYWxzZSwiYXBwX2Rpc2FibGVkIjpmYWxzZSwibWluX2FsbG93ZWRfdmVyc2lvbiI6IiIsImRpc2FibGVkX3ZlcnNpb25zIjpbXSwiZGlzYWJsZWRfbWVzc2FnZSI6IiIsInJlbGVhc2Vfbm90ZXMiOiLloZTlupPpgJogdjEuMO+8muaWsOWinui3qOW5s+WPsOaXoOaEn+iHquWKqOabtOaWsOOAgeWFrOWRiumAmuefpeS4juW8uuWItuWBnOeUqOeuoeaOp+OAgiIsInBhY2thZ2Vfc2hhMjU2IjoiQTkzNjc0NEY2NTYxRDZCM0MxODAzMjZFOTM3QkQ5RDFFQkQyOTMzRjVDNEJBOUMxMkM2NzQwOUZGNDI5NDQ1NSIsInBhY2thZ2Vfc2l6ZSI6NTc5MjI1NiwiZG93bmxvYWRfdXJscyI6WyJodHRwczovL2dpdGVlLmNvbS95ZXNoZW45OTYvdGFrdXRvbmctcmVsZWFzZXMvcmVsZWFzZXMvZG93bmxvYWQvcmVsLXRha3V0b25nLXYxLjAuMC90YWt1dG9uZ18xLjAuMC5leGUiLCJodHRwczovL2dpdGh1Yi5jb20veWVzaGVuOTk2L3Rha3V0b25nLXJlbGVhc2VzL3JlbGVhc2VzL2Rvd25sb2FkL3JlbC10YWt1dG9uZy12MS4wLjAvdGFrdXRvbmdfMS4wLjAuZXhlIl0sIm5vdGljZXMiOltdLCJyZXZva2VkX25vdGljZV9pZHMiOltdfQ==",
+  "sig_b64": "lRDQmmeiME4Dt0Qoymt+9wB62I3eh8vyC1icXd6uBREd8JLM3ede/0yTbXxN7BzzwFI/shB2ePuIMHQ15NYMBkQ84t5GEka34qf5An1HHvxpoHguZ2s4UDTnFLPkoSKXYqBCKLMJDhzM1iVVcDnTDRyQX2+Fvgblv97+nRTj+cJk9pU+PHfowaVNWuT74jrtdKbE0n27BfSuccd2NKmYr55isMybJrDXKtPscRL9x/XEPadQUFT+Jj4KhKUQJU1b8m47FvALwuINxXndxtIP3GfAxVDgad8pKCQ4z/sTP1WTnlNcKyyzTAvJI7QzmY++wydLiKOFjxyZhNzMkSsyOTwlIlRbkxQWTmGvXJ5DLFUOT0zXa5z6ZMHD6YvDvbkgJIj2dYAxfTYZxvMS2+erXJ4cIRUaJEFbqbJy3hSnwVpuGcBVHGfWAv5g8Ux6bgwrxQgGEY4Aq4AwtcgRsrml+zk1lS+m6e4eXV9AEBWgjpVy3h+ivkXuw1fmCO9WOHBs",
+  "manifest": {
+    "app_id": "takutong",
+    "revision": 8,
+    "issued_at": "2026-12-27T14:00:36.2801160+00:00",
+    "latest_version": "1.0.0",
+    "force_update": false,
+    "app_disabled": false,
+    "min_allowed_version": "",
+    "disabled_versions": [],
+    "disabled_message": "",
+    "release_notes": "塔库通 v1.0：新增跨平台无感自动更新、公告通知与强制停用管控。",
+    "package_sha256": "A936744F6561D6B3C180326E937BD9D1EBD2933F5C4BA9C12C67409FF4294455",
+    "package_size": 5792256,
+    "download_urls": [
+      "https://gitee.com/yeshen996/takutong-releases/releases/download/rel-takutong-v1.0.0/takutong_1.0.0.exe",
+      "https://github.com/yeshen996/takutong-releases/releases/download/rel-takutong-v1.0.0/takutong_1.0.0.exe"
+    ],
+    "notices": [],
+    "revoked_notice_ids": []
+  }
+}
